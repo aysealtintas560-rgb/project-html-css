@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Image Search</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="nav">
+    <a href="index.html">Search</a>
+    <a href="advanced.html">Advanced</a>
+  </nav>
+
+  <main class="center">
+    <h1 class="logo">Images</h1>
+    <form action="https://www.google.com/search" method="GET">
+      <input type="hidden" name="tbm" value="isch">
+      <input type="text" name="q" class="search-box" autocomplete="off" required>
+      <div class="buttons">
+        <input type="submit" value="Image Search">
+      </div>
+    </form>
+  </main>
+</body>
+</html>
